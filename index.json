@@ -121,6 +121,44 @@
       ]
     },
     {
+      "id": "vn.langlangson",
+      "name": "Lãng Lãng Sơn",
+      "version": "1.0.0",
+      "type": "video",
+      "lang": "vi",
+      "description": "Xem phim trên Lãng Lãng Sơn (langlangson.xyz)",
+      "icon": "icons/vn.langlangson.png",
+      "url": "vn.langlangson-1.0.0.tqx",
+      "size": 138215,
+      "sha256": "d197bd1b82e032e2b8ae225d830b50d3bd6e83a0294bc314353270096c1cdb95",
+      "signature": "kJuczXQwY9tfPQJ/WXn5LDhr1JNeNNiMGqfwzba3hmmD12RVZJsi0RQvH83AgdaVM6YLalGg9esDh0UQIzMjDw==",
+      "changelog": "Thêm vn.langlangson",
+      "permissions": {
+        "browser": true,
+        "cookies": "isolated",
+        "mediaProxy": true
+      },
+      "hosts": [
+        "langlangson.xyz",
+        "www.langlangson.xyz",
+        "*.langlangson.xyz",
+        "youtube.com",
+        "www.youtube.com",
+        "m.youtube.com",
+        "youtu.be",
+        "*.ytimg.com",
+        "*.googlevideo.com",
+        "facebook.com",
+        "www.facebook.com",
+        "m.facebook.com",
+        "*.facebook.com",
+        "fb.watch",
+        "*.fbcdn.net",
+        "t.me",
+        "telegram.org"
+      ]
+    },
+    {
       "id": "vn.mongtruyen",
       "name": "MongTruyen",
       "version": "1.0.2",
