@@ -123,16 +123,16 @@
     {
       "id": "vn.langlangson",
       "name": "Lãng Lãng Sơn",
-      "version": "1.0.10",
+      "version": "1.0.12",
       "type": "video",
       "lang": "vi",
       "description": "Xem phim trên Lãng Lãng Sơn (langlangson.xyz)",
       "icon": "icons/vn.langlangson.png",
-      "url": "vn.langlangson-1.0.10.tqx",
-      "size": 143587,
-      "sha256": "9bb41beecc0dd1a4161e78364501d9b76b01e0b9f8e55da8d7731cc3e5a61e19",
-      "signature": "Anq530po8W5VCZdouR6pWgYHVcLxGAY3Sme9zMYDhV5S642t9mG54k/txM/IP8BeGIQit7UNDYqIo28+jGboAQ==",
-      "changelog": "Chặn ads YouTube: embed qua Piped/Invidious frontend (mặc định piped.video), chọn được trong Cài đặt",
+      "url": "vn.langlangson-1.0.12.tqx",
+      "size": 145407,
+      "sha256": "bcd9821c6a36e6f9a673a4e8fea4fb0fb3a79378fbadd3fd0055258cb5d79197",
+      "signature": "77Jrmggp2el2rg2AOZ3saj9o9KSh9hB/8HpVFkmDbJiuu1PbRbELBxDb0Ysfsiyzn6Y43nVKSSilDnkj7gL9AQ==",
+      "changelog": "Chặn ads YouTube bằng inject JS skip, các kênh khác (Facebook/TikTok/Telegram) lấy link phát thẳng",
       "permissions": {
         "browser": true,
         "cookies": "isolated",
@@ -149,7 +149,18 @@
         "*.youtube.com",
         "*.ytimg.com",
         "*.googlevideo.com",
-        "*.ggpht.com"
+        "*.ggpht.com",
+        "www.facebook.com",
+        "m.facebook.com",
+        "*.facebook.com",
+        "*.fbcdn.net",
+        "fb.watch",
+        "www.tikwm.com",
+        "*.tikwm.com",
+        "*.tiktokcdn.com",
+        "*.tiktokcdn-us.com",
+        "t.me",
+        "*.telesco.pe"
       ]
     },
     {
