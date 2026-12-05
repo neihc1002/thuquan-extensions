@@ -5,6 +5,38 @@
   "publicKey": "cOaV1G7YqLCJGtUt9gffLn1o1P3k5DsP3EWtOLH1+EI=",
   "extensions": [
     {
+      "id": "vn.3dsieunet",
+      "name": "3D Siêu Nét",
+      "version": "1.0.0",
+      "type": "video",
+      "lang": "vi",
+      "description": "Xem phim hoạt hình AI 3D trên 3D Siêu Nét (3dsieunet.com), thuyết minh và vietsub",
+      "icon": "icons/vn.3dsieunet.png",
+      "url": "vn.3dsieunet-1.0.0.tqx",
+      "size": 77784,
+      "sha256": "68b287b351771ea327aa83d2bbbe554ed25bb5a80607f6193fd26bce5925f001",
+      "signature": "uVp8FiohkSa43clv2ytkOUD0neSKVlzmzPUzCdgE+QneAPpbVhqq293DKkFjYhkY4+nxiZVWAgFcxNEWY9T/Aw==",
+      "changelog": "Extension mới: phim AI 3D trên 3dsieunet.com, thuyết minh/vietsub, nguồn YouTube phát bằng player của app",
+      "permissions": {
+        "browser": true,
+        "mediaProxy": true
+      },
+      "hosts": [
+        "3dsieunet.com",
+        "www.3dsieunet.com",
+        "api.3dsieunet.com",
+        "media.3dsieunet.com",
+        "*.3dsieunet.com",
+        "youtube.com",
+        "www.youtube.com",
+        "*.youtube.com",
+        "*.googlevideo.com",
+        "*.ytimg.com",
+        "jnn-pa.googleapis.com",
+        "www.google.com"
+      ]
+    },
+    {
       "id": "vn.animetvn",
       "name": "AnimeTVN",
       "version": "1.0.1",
@@ -111,8 +143,8 @@
       "icon": "icons/vn.gamomephim.png",
       "url": "vn.gamomephim-1.0.0.tqx",
       "size": 28739,
-      "sha256": "9cc8a71713d7a41dd43149518399569ae816a5246d1846c1683873e06d2ed06e",
-      "signature": "7WjO011X+DJVxfr5YhwtfDpSg/3zsK9pNrLpuHmnJ8J7vXn5M/A7Qpyw6ARLasHlFLiOG8+y4sE/k4NVEaRACQ==",
+      "sha256": "e5e0d028f41544f7ff06a3af60b5f2c5f35d52aee7a25c9ef9efbf0b5cd554e9",
+      "signature": "/HoJC+SJ96pFGNRCN4ewujCP+PIA6LvHDie+5JsFnG/6jm4RbwpRrx9Av9mRNxstG1aQ2JAMloOxheel6grnAg==",
       "changelog": "Gà Mờ Mê Phim (gamomephim.org)",
       "permissions": {},
       "hosts": [
@@ -123,16 +155,16 @@
     {
       "id": "vn.langlangson",
       "name": "Lãng Lãng Sơn",
-      "version": "1.0.18",
+      "version": "1.0.20",
       "type": "video",
       "lang": "vi",
       "description": "Xem phim trên Lãng Lãng Sơn (langlangson.xyz)",
       "icon": "icons/vn.langlangson.png",
-      "url": "vn.langlangson-1.0.18.tqx",
-      "size": 147333,
-      "sha256": "c7fd562a76f9bc036773f2ff1b073dc4a5378577dd61bd560eba69a37aaeafa7",
-      "signature": "NoFn2yO2c4rnE+QnUeSsxwBVCWGpmv91lx2pasEvXkHYfqU26gUTQS7dM6ihq/eZ4l7JTyDtxbpmGkagKdqdBg==",
-      "changelog": "1.0.18: phim nhiều mùa mỗi mùa 1 tập hiện 'Mùa N' (giống site). Fix bằng data thật từ /api/movie qua Chrome CDP",
+      "url": "vn.langlangson-1.0.20.tqx",
+      "size": 210243,
+      "sha256": "ce5166149254ad9c747b9bc0cd0ece4268c7d48a248ecdb7603b4cefe3908e0c",
+      "signature": "2Nmw6BWVJuH5CzbUTBgZxrQx1xamePcJAMBhsqSgsuuxXRVSvREhtWsIItI8GR7v+fr5jkDtQGlL3IWvRq4YCw==",
+      "changelog": "YouTube phát bằng player của app tới 1080p (PO token + giải chữ ký), chọn chất lượng trong cài đặt",
       "permissions": {
         "browser": true,
         "cookies": "isolated",
@@ -150,6 +182,8 @@
         "*.ytimg.com",
         "*.googlevideo.com",
         "*.ggpht.com",
+        "jnn-pa.googleapis.com",
+        "www.google.com",
         "www.facebook.com",
         "m.facebook.com",
         "*.facebook.com",
@@ -179,6 +213,30 @@
       "permissions": {},
       "hosts": [
         "*.mongtruyen.com"
+      ]
+    },
+    {
+      "id": "vn.phim4k",
+      "name": "Phim 4K",
+      "version": "1.0.0",
+      "type": "video",
+      "lang": "vi",
+      "description": "Xem phim bộ / phim lẻ / hoạt hình trên kho dùng chung của Phim 4K (KKPhim/NguonC), HLS trực tiếp từ phim1280.tv & kkphimplayer6.com, không cần ký.",
+      "url": "vn.phim4k-1.0.0.tqx",
+      "size": 6366,
+      "sha256": "061078faaec714c28f996a98132c959f7421b264f242997121dcf246adb867d8",
+      "signature": "zRilUxmKg6rWuRbK3Yh6Y0isHmRfRraTrYExml15xnRoN0TxqzqgCPmXoYAl2NWtsxIpALYqrSARDEGA85N7DA==",
+      "changelog": "Extension mới: Phim 4K",
+      "permissions": {
+        "cookies": "isolated",
+        "mediaProxy": true
+      },
+      "hosts": [
+        "free.cryboiz.workers.dev",
+        "*.cryboiz.workers.dev",
+        "*.phim1280.tv",
+        "*.kkphimplayer6.com",
+        "*.kkphim2.com"
       ]
     },
     {
