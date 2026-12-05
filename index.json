@@ -1,0 +1,84 @@
+{
+  "$schema": "https://thuquan.app/tqx/repo.schema.json",
+  "name": "Kho Thư Quán",
+  "apiVersion": 1,
+  "publicKey": "cOaV1G7YqLCJGtUt9gffLn1o1P3k5DsP3EWtOLH1+EI=",
+  "extensions": [
+    {
+      "id": "vn.animevietsub",
+      "name": "AnimeVietsub",
+      "version": "1.0.0",
+      "type": "video",
+      "lang": "vi",
+      "description": "Xem anime Vietsub trên AnimeVietsub",
+      "url": "vn.animevietsub-1.0.0.tqx",
+      "size": 7886,
+      "sha256": "4dde736247ee69e19e5776a723e7cfd00bc96bd81f816f5720f1e1cfde5a236e",
+      "signature": "XYIrTK+d+NhVXNZtqRhE2f3xy4Z41wc1tdLgSBnyvBVhrhiYwT89yHu1HZFEBj8RKPtkh0DCvCbnKor1z9FWDw==",
+      "permissions": {
+        "browser": true,
+        "cookies": "isolated",
+        "mediaProxy": true
+      },
+      "hosts": [
+        "*.animevietsub.zone",
+        "*.googleapiscdn.com",
+        "*.googleusercontent.com"
+      ]
+    },
+    {
+      "id": "vn.gamomephim",
+      "name": "Gà Mờ Mê Phim",
+      "version": "1.0.0",
+      "type": "video",
+      "lang": "vi",
+      "description": "Phim ngắn, phim tổng tài Vietsub và Thuyết minh",
+      "icon": "icons/vn.gamomephim.png",
+      "url": "vn.gamomephim-1.0.0.tqx",
+      "size": 28739,
+      "sha256": "9cc8a71713d7a41dd43149518399569ae816a5246d1846c1683873e06d2ed06e",
+      "signature": "7WjO011X+DJVxfr5YhwtfDpSg/3zsK9pNrLpuHmnJ8J7vXn5M/A7Qpyw6ARLasHlFLiOG8+y4sE/k4NVEaRACQ==",
+      "changelog": "Gà Mờ Mê Phim (gamomephim.org)",
+      "permissions": {},
+      "hosts": [
+        "gamomephim.org",
+        "*.gamomephim.org"
+      ]
+    },
+    {
+      "id": "vn.mongtruyen",
+      "name": "MongTruyen",
+      "version": "1.0.1",
+      "type": "novel",
+      "lang": "vi",
+      "description": "Truyện chữ ngôn tình, đam mỹ, chương có mật khẩu",
+      "url": "vn.mongtruyen-1.0.1.tqx",
+      "size": 6412,
+      "sha256": "9e5431edc4e6177aeb2f495296fdc9ae8285dd559993ad023a1278da6ce4f97e",
+      "signature": "7/FNROP7pieUhCJwdhlBDiAvI01kZI9tFIauRK6Ab500fGiY8KcAy1ZAouQ0NQsGjKpceHfRs/Zn8r+46G7GCQ==",
+      "changelog": "Chương VIP báo rõ",
+      "permissions": {},
+      "hosts": [
+        "*.mongtruyen.com"
+      ]
+    },
+    {
+      "id": "vn.truyenfull",
+      "name": "TruyenFull",
+      "version": "1.1.1",
+      "type": "novel",
+      "lang": "vi",
+      "description": "Truyện chữ tiếng Việt, đủ thể loại",
+      "url": "vn.truyenfull-1.1.1.tqx",
+      "size": 2562,
+      "sha256": "9855a4f3b58b3aa9b11e74fbbffe0f965837a2eabe25082f2d5544779d9cc52f",
+      "signature": "TT2j0xQ0eJBF4WuZflPN0yKOmBp3WdtUJViIbnQLRTjRDXg/iZY/INaSd8OBPwawM7CCS663kXiJ9vThyXzqAw==",
+      "changelog": "Mục lục tải từng phần",
+      "permissions": {},
+      "hosts": [
+        "*.truyenfull.live",
+        "*.truyenfull.vision"
+      ]
+    }
+  ]
+}
