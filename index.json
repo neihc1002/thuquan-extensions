@@ -123,16 +123,16 @@
     {
       "id": "vn.langlangson",
       "name": "Lãng Lãng Sơn",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "type": "video",
       "lang": "vi",
       "description": "Xem phim trên Lãng Lãng Sơn (langlangson.xyz)",
       "icon": "icons/vn.langlangson.png",
-      "url": "vn.langlangson-1.0.7.tqx",
-      "size": 140999,
-      "sha256": "77a994ea281ec3a07069d23af31cc60d06af448ea86f4e4bc86bd0926a0cf627",
-      "signature": "aBOfiFxNlO3JuWvhOU1EFSAM+y5qA7iklEd5dFQ4HkYkO/81RhYvUJTM4J7qYP9J9Z1b9WTpQ9qRH4DQa65xBA==",
-      "changelog": "Phát YouTube bằng embed WebView (bỏ Piped)",
+      "url": "vn.langlangson-1.0.8.tqx",
+      "size": 142223,
+      "sha256": "807949b830853ab3594e0c960ce0625da07fbe130d474ee275a63fec508f7d5c",
+      "signature": "cCGcfqlu0j/xYHb45zD8rmMsCPRGF96oXzfSCnoeaviMR82lKi+9ghJOjnIr+zdx1TNMZ3MsXb5Ec7P0E1o6BA==",
+      "changelog": "Giải YouTube ra HLS/MP4 qua InnerTube (IOS + ANDROID_VR + TV_EMBED), bỏ embed WebView và Piped",
       "permissions": {
         "browser": true,
         "cookies": "isolated",
@@ -149,15 +149,7 @@
         "*.youtube.com",
         "*.ytimg.com",
         "*.googlevideo.com",
-        "*.ggpht.com",
-        "facebook.com",
-        "www.facebook.com",
-        "m.facebook.com",
-        "*.facebook.com",
-        "fb.watch",
-        "*.fbcdn.net",
-        "t.me",
-        "telegram.org"
+        "*.ggpht.com"
       ]
     },
     {
