@@ -1,6 +1,6 @@
 {
   "$schema": "https://thuquan.app/tqx/repo.schema.json",
-  "name": "Kho Thư Quán",
+  "name": "Thu Quan Repository",
   "apiVersion": 1,
   "publicKey": "cOaV1G7YqLCJGtUt9gffLn1o1P3k5DsP3EWtOLH1+EI=",
   "extensions": [
@@ -16,7 +16,7 @@
       "size": 77982,
       "sha256": "550787d6cc4afb87fbab561d10b2475bcdbf49ecee0fb4822bcfe1a2e4a8981e",
       "signature": "1iH5OAOfdRbXswp5Pfrp74oK17Tc+t3V4o58DGVpwno5fMQ5JCnOyAGXAXRqZmNXChMW3Vl93UmKbAPYuOFaCQ==",
-      "changelog": "Thư Quán 1.0",
+      "changelog": "Thu Quan 1.0",
       "permissions": {
         "browser": true,
         "mediaProxy": true
@@ -48,7 +48,7 @@
       "size": 138684,
       "sha256": "5d85a20a89bc540f12e532597f58343292bd392aaa8d4c3e98655dcdc9bb9e96",
       "signature": "3hvoSwIxR9SRb/3mOwkx327Crp0HQXbzXRUoWzWf6y9kguddgbyrQPApE11C+flY+4dW/Q+Bl3lVNR+20xG3CQ==",
-      "changelog": "Thư Quán 1.0",
+      "changelog": "Thu Quan 1.0",
       "permissions": {
         "browser": true,
         "cookies": "isolated",
@@ -82,7 +82,7 @@
       "size": 114018,
       "sha256": "19e131bbc5c373a770b9fa23343c75e18b522798c5d61140eabadf78796f0790",
       "signature": "R7xxK8WEYG+kJOAI844gTQvJkasymaeINQrVq8v7jCfcSgeNtMThSsWvjXHyssXux66OA09H8wieIrxTmJv/Cg==",
-      "changelog": "Thư Quán 1.0",
+      "changelog": "Thu Quan 1.0",
       "permissions": {
         "browser": true,
         "cookies": "isolated",
@@ -106,7 +106,7 @@
       "size": 93096,
       "sha256": "59e71f0ff9dd2ea7a148b09a111822de04653dfa41077992b16142179199b979",
       "signature": "+M9v41LlN50KxsxlwjC9+SlFSvl0AShSGu6y0pOEMQa/zUBGetkfzA5uVRY/wOLbfyWWsoxHQ7jugLyt3Jp7BQ==",
-      "changelog": "Thư Quán 1.0",
+      "changelog": "Thu Quan 1.0",
       "permissions": {
         "browser": true,
         "cookies": "isolated",
@@ -145,7 +145,7 @@
       "size": 28859,
       "sha256": "b484a66079d86a7719670f65e6eb31d758edddc7af9e6208f980ed3fb47753e9",
       "signature": "TBHtgsXf5HVtDGj5+l959hPUwemhZRe0tlX8O6ITWXYG9Ia6e+VEPgvKjJ8x7b8KjFs65vf07B9SwWpmxhOzBA==",
-      "changelog": "Thư Quán 1.0",
+      "changelog": "Thu Quan 1.0",
       "permissions": {},
       "hosts": [
         "gamomephim.org",
@@ -164,7 +164,7 @@
       "size": 210883,
       "sha256": "2caaf2569f8e4cc99486569ce77ed63ff78edec6a4db2394976d9a3c733922fb",
       "signature": "SWBWRKgyv0UUj3Asu23aWHwvB1B/b22/mvR10cfCs7hMzOsiemTCBpycxho/qS3KzZX9gB4HX7e4Bj4eaYMGCw==",
-      "changelog": "Thư Quán 1.0",
+      "changelog": "Thu Quan 1.0",
       "permissions": {
         "browser": true,
         "cookies": "isolated",
@@ -209,7 +209,7 @@
       "size": 107159,
       "sha256": "15e4cc2e2dea201cb3d94d9467b3f11714992d82f14012f452bd612ab58bf614",
       "signature": "Ug6o5IFDKNMjOn0iq2uenfS+rXfovGEH9ymfrK4DbmylVfIgWGwOweqVvug7DCN1Qv/1o04FXLtun8B7vhp2DA==",
-      "changelog": "Thư Quán 1.0",
+      "changelog": "Thu Quan 1.0",
       "permissions": {},
       "hosts": [
         "*.mongtruyen.com"
@@ -226,7 +226,7 @@
       "size": 6497,
       "sha256": "8b05979ab721111f9ac612adaad1ded626534d62a2d55042d46c83216cdec2e2",
       "signature": "MjTy1wDjVpXpM5iOsQluRdLOL8mLPR+uP+EUuDLBF8LEXkVrUTOnwoANFmhXzQXOiD2M4/mdr6yF1mGPvBZSCA==",
-      "changelog": "Thư Quán 1.0",
+      "changelog": "Thu Quan 1.0",
       "permissions": {
         "cookies": "isolated",
         "mediaProxy": true
@@ -251,7 +251,7 @@
       "size": 23030,
       "sha256": "6b6490f6d4b52e19ed38c3512ac5d30883150e67ee97bb4321aa73384625d9e9",
       "signature": "Ponb4zbM5a/CBajysj+OHPYmHNwU1IXqLQFjiBOA1aPf/u3qTx5BVFCWuaPRT/BhNSxOVAgjLAUkbOYHpttvCQ==",
-      "changelog": "Thư Quán 1.0",
+      "changelog": "Thu Quan 1.0",
       "permissions": {},
       "hosts": [
         "*.truyenfull.live",
