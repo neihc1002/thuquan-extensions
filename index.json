@@ -261,16 +261,16 @@
     {
       "id": "vn.tyt",
       "name": "TYT",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "type": "novel",
       "lang": "vi",
       "description": "TYT — ngôn tình, đam mỹ, xuyên không. Cần user-id + refresh token để đọc chương 5 trở đi.",
       "icon": "icons/vn.tyt.png",
-      "url": "vn.tyt-1.0.0.tqx",
-      "size": 9464,
-      "sha256": "5827807d1e81c22fa4046e61424f83ab5bf874f14b09e2ddb5d6404b7990e440",
-      "signature": "p0yL3Sf8SJnqMomAKpFLdAqJMYPmJ5rphl3XC0v2J/mytLoWqXJ1H2GNvOKL3NhaHrFsbu2ZJoYkbxzS2jyPBw==",
-      "changelog": "Thu Quan 1.0",
+      "url": "vn.tyt-1.0.1.tqx",
+      "size": 10493,
+      "sha256": "a575244cd7ca34071b1d9157b370a8b18c0e70e9c4b8c39b5d96653056495d40",
+      "signature": "Uwrb2w7A33psnfUEHeRoAsQesz9MhknEYG3DoSo/xqVvlxnS7dIEw+9XNGLyAT8O9RqMjBlLI/woJ4KCtnXBBA==",
+      "changelog": "Pace requests to TYT's rate limit; cache chapters",
       "permissions": {
         "cookies": "isolated"
       },
