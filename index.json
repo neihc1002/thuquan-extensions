@@ -257,6 +257,29 @@
         "*.truyenfull.live",
         "*.truyenfull.vision"
       ]
+    },
+    {
+      "id": "vn.tyt",
+      "name": "TYT",
+      "version": "1.0.0",
+      "type": "novel",
+      "lang": "vi",
+      "description": "TYT — ngôn tình, đam mỹ, xuyên không. Cần user-id + refresh token để đọc chương 5 trở đi.",
+      "icon": "icons/vn.tyt.png",
+      "url": "vn.tyt-1.0.0.tqx",
+      "size": 9464,
+      "sha256": "5827807d1e81c22fa4046e61424f83ab5bf874f14b09e2ddb5d6404b7990e440",
+      "signature": "p0yL3Sf8SJnqMomAKpFLdAqJMYPmJ5rphl3XC0v2J/mytLoWqXJ1H2GNvOKL3NhaHrFsbu2ZJoYkbxzS2jyPBw==",
+      "changelog": "Thu Quan 1.0",
+      "permissions": {
+        "cookies": "isolated"
+      },
+      "hosts": [
+        "api.noveltyt.app",
+        "img.tytnv.me",
+        "*.tytnv.me",
+        "*.tytnv.com"
+      ]
     }
   ]
 }
