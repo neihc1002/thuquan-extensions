@@ -155,16 +155,16 @@
     {
       "id": "vn.hoathinh3d",
       "name": "Hoathinh3D",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "type": "video",
       "lang": "vi",
       "description": "Xem phim hoạt hình 3D Vietsub trên Hoathinh3D",
       "icon": "icons/vn.hoathinh3d.png",
-      "url": "vn.hoathinh3d-1.0.0.tqx",
-      "size": 139698,
-      "sha256": "c6855f8a98f33dba0332565a5856ecb6d2e30dd99eeefa3f0888c4d0b9e339d9",
-      "signature": "84rwe9XKjxXBuIlmbqLwk5b3qhfi1skLrqrnNZwUGV7DwYJWGfmfWxfAgove/E7vcu71TR6EgYjrdI6oQokcCg==",
-      "changelog": "Extension mới: xem phim hoạt hình 3D Trung Quốc Vietsub trên Hoathinh3D",
+      "url": "vn.hoathinh3d-1.1.0.tqx",
+      "size": 140674,
+      "sha256": "f480a3605f387bcea575bdc028555ae7854253e29e21cfda1a8eb2c148fe9964",
+      "signature": "C4uR55cemCk37IrRl1YHO4zJK5D4r+NJ7RuhMrbH8zMZWNRxDtiBoL17NAAEIYw1/DfieD8Nt4mM/6g4BShPDw==",
+      "changelog": "Play HLS directly (decrypt the embed playlist) instead of the embedded player; keep the embed as a fallback",
       "permissions": {
         "browser": true,
         "cookies": "isolated",
@@ -179,7 +179,8 @@
         "*.byteoversea.com",
         "*.byteimg.com",
         "*.tiktokcdn.com",
-        "*.tiktokv.com"
+        "*.tiktokv.com",
+        "*.cdnfb.net"
       ]
     },
     {
