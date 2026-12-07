@@ -153,6 +153,36 @@
       ]
     },
     {
+      "id": "vn.hoathinh3d",
+      "name": "Hoathinh3D",
+      "version": "1.0.0",
+      "type": "video",
+      "lang": "vi",
+      "description": "Xem phim hoạt hình 3D Vietsub trên Hoathinh3D",
+      "icon": "icons/vn.hoathinh3d.png",
+      "url": "vn.hoathinh3d-1.0.0.tqx",
+      "size": 139698,
+      "sha256": "c6855f8a98f33dba0332565a5856ecb6d2e30dd99eeefa3f0888c4d0b9e339d9",
+      "signature": "84rwe9XKjxXBuIlmbqLwk5b3qhfi1skLrqrnNZwUGV7DwYJWGfmfWxfAgove/E7vcu71TR6EgYjrdI6oQokcCg==",
+      "changelog": "Extension mới: xem phim hoạt hình 3D Trung Quốc Vietsub trên Hoathinh3D",
+      "permissions": {
+        "browser": true,
+        "cookies": "isolated",
+        "mediaProxy": true
+      },
+      "hosts": [
+        "hoathinh3d.si",
+        "*.hoathinh3d.si",
+        "*.ibytedance.net",
+        "*.ibytedance.com",
+        "*.bytedance.net",
+        "*.byteoversea.com",
+        "*.byteimg.com",
+        "*.tiktokcdn.com",
+        "*.tiktokv.com"
+      ]
+    },
+    {
       "id": "vn.langlangson",
       "name": "Lãng Lãng Sơn",
       "version": "1.0.26",
