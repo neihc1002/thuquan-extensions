@@ -323,6 +323,29 @@
       ]
     },
     {
+      "id": "vn.tutientv",
+      "name": "Tu Tiên TV",
+      "version": "1.0.0",
+      "type": "video",
+      "lang": "vi",
+      "description": "Hoạt hình 3D tiên hiệp, huyền huyễn Trung Quốc vietsub và thuyết minh trên Tu Tiên TV (tutien.com.vn)",
+      "icon": "icons/vn.tutientv.png",
+      "url": "vn.tutientv-1.0.0.tqx",
+      "size": 8275,
+      "sha256": "44164aa8d62563dc20e492e54342b016a1cf375bbb9ceabe05171908625201a8",
+      "signature": "M8HtV36+RujQr3NCPNDEfpaURzfjm0iT/NBxw0pnPaPnQmjTwwtcImqbn3dzxW6hVSLCzVL9m4Beyv0ys8yUCA==",
+      "changelog": "Initial release",
+      "permissions": {
+        "mediaProxy": true
+      },
+      "hosts": [
+        "tutien.com.vn",
+        "*.tutien.com.vn",
+        "tutien.tv",
+        "*.tutien.tv"
+      ]
+    },
+    {
       "id": "vn.tyt",
       "name": "TYT",
       "version": "1.0.1",
