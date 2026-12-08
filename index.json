@@ -271,6 +271,35 @@
       ]
     },
     {
+      "id": "vn.phimaihot",
+      "name": "Phim AI Hot",
+      "version": "1.0.0",
+      "type": "video",
+      "lang": "vi",
+      "description": "Phim AI đang hot trên YouTube gom theo thể loại: phim Trung Quốc, hoạt hình, fantasy, phim ngắn… xem trực tiếp trong app.",
+      "icon": "icons/vn.phimaihot.png",
+      "url": "vn.phimaihot-1.0.0.tqx",
+      "size": 74743,
+      "sha256": "e89e06ab7e392369ca49f1b666a4ede46b0e635f53a5038166aa1ef47cf3d3b5",
+      "signature": "6J0UHtHwHMjMvHjr8gsTFvcQtLTFSBdWhdfGRaVUWTqOn/IR1BCJu3BU3GhpA1TDNRLbFj4daGzkk1e8G70rCA==",
+      "changelog": "Initial release",
+      "permissions": {
+        "browser": true,
+        "mediaProxy": true
+      },
+      "hosts": [
+        "phimai.online",
+        "www.phimai.online",
+        "*.ytimg.com",
+        "youtube.com",
+        "www.youtube.com",
+        "*.youtube.com",
+        "*.googlevideo.com",
+        "jnn-pa.googleapis.com",
+        "www.google.com"
+      ]
+    },
+    {
       "id": "vn.truyenfull",
       "name": "TruyenFull",
       "version": "1.0.0",
