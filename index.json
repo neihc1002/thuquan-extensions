@@ -138,6 +138,35 @@
       ]
     },
     {
+      "id": "vn.dkt",
+      "name": "DKT Phim",
+      "version": "1.0.0",
+      "type": "video",
+      "lang": "vi",
+      "description": "Kho phim DKT (phim1280/KKPhim): hơn 1.100 phim Vietsub / Thuyết minh / Lồng tiếng, HLS trực tiếp, không dùng embed.",
+      "icon": "icons/vn.dkt.png",
+      "url": "vn.dkt-1.0.0.tqx",
+      "size": 27058,
+      "sha256": "4cc66982f82ac347d3f04853970c3b21d0b4781772dea980238a136a1b56c07e",
+      "signature": "/312YQskTeHcAKG/NBvdnen0g/NVLlMu9ZloOCWJc+cxurK+phvOV4DGI/wJyGlp4TDtm7T0FHI/s3QW1a34BQ==",
+      "changelog": "First release: direct HLS movie library",
+      "permissions": {
+        "cookies": "isolated",
+        "mediaProxy": true
+      },
+      "hosts": [
+        "docs.google.com",
+        "*.phim1280.tv",
+        "*.kkphimplayer6.com",
+        "*.kkphimplayer7.com",
+        "*.kkphimplayer261206.com",
+        "*.kvp726.com",
+        "*.kvp1202.com",
+        "phimimg.com",
+        "*.phimimg.com"
+      ]
+    },
+    {
       "id": "vn.gamomephim",
       "name": "Gà Mờ Mê Phim",
       "version": "1.0.1",
