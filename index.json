@@ -268,6 +268,28 @@
       ]
     },
     {
+      "id": "vn.luottruyen",
+      "name": "Lướt Truyện",
+      "version": "1.0.0",
+      "type": "comic",
+      "lang": "vi",
+      "description": "Truyện tranh manhwa, manhua, manga: duyệt theo thể loại, xếp hạng, tìm kiếm. Đọc chương cần đăng nhập tài khoản của site.",
+      "icon": "icons/vn.luottruyen.png",
+      "url": "vn.luottruyen-1.0.0.tqx",
+      "size": 4371,
+      "sha256": "edcdc5284a8562430e4541828fe7e8bf0047238340ddad54730f31f82abe13b0",
+      "signature": "FNZjeBRpAHh6LrajNCROuslg47MMDFdU6+iIloHABlLFECKZm13CxqNwnQqC/rC/bYfM75V2+6SbdJwuqR1VBg==",
+      "changelog": "First release.",
+      "permissions": {
+        "cookies": "shared"
+      },
+      "hosts": [
+        "luottruyen999.com",
+        "*.luottruyen999.com",
+        "*.dichvucdn.com"
+      ]
+    },
+    {
       "id": "vn.mongtruyen",
       "name": "MongTruyen",
       "version": "1.0.0",
