@@ -270,16 +270,16 @@
     {
       "id": "vn.luottruyen",
       "name": "Lướt Truyện",
-      "version": "1.1.2",
+      "version": "1.2.0",
       "type": "comic",
       "lang": "vi",
       "description": "Truyện tranh manhwa, manhua, manga: duyệt theo thể loại, xếp hạng, tìm kiếm. Đọc chương cần đăng nhập tài khoản của site.",
       "icon": "icons/vn.luottruyen.png",
-      "url": "vn.luottruyen-1.1.2.tqx",
-      "size": 4905,
-      "sha256": "008c46cda473fab58e47a97b883682786c2e3025db770e07e3436f054b795dfb",
-      "signature": "6W92WmMkiNyKeC4g7V2rKgsAC86oJErgsII/yKNn2Wo19sXPE/S95gygFg/Y5Nyk6bjl2kCOGEN6F/kY4j9XAQ==",
-      "changelog": "Fix the followed comics list.",
+      "url": "vn.luottruyen-1.2.0.tqx",
+      "size": 5401,
+      "sha256": "b8ca1373d9aecb32b0eb24789a2ad4dbfc262bf64fd52ce26dda2564d6f3b821",
+      "signature": "JRjbcyv6dDnpFKOr1rVQ2z0ogsvOXq3X8ZyyMGd3t7nWPDmqrgKmWARSKwUjkWWuru5WxlRdJ6hOpxQ9mCDzDg==",
+      "changelog": "Add an optional sign-in cookie setting.",
       "permissions": {
         "cookies": "shared"
       },
