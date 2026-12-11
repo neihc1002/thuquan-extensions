@@ -37,6 +37,38 @@
       ]
     },
     {
+      "id": "vn.animesub",
+      "name": "AnimeT (animesub.site)",
+      "version": "1.0.0",
+      "type": "video",
+      "lang": "vi",
+      "description": "Xem anime Vietsub trên AnimeT (animesub.site)",
+      "icon": "icons/vn.animesub.png",
+      "url": "vn.animesub-1.0.0.tqx",
+      "size": 53281,
+      "sha256": "13f06a981acb82132a1c8bae1407e44bf0d9f23e5cdbab0e32dc3af13d3a76ca",
+      "signature": "aU36SIJvtaKNXCmldflX/deSNo6XHG4vHIlV6wCwtJ4EKC7ZFJFIxbdKmsaEnrgfm5iWgIK7M8xQGOdztsHDCw==",
+      "changelog": "New: AnimeT (animesub.site). HRX (Hydrax mp4) and VIP (ssPlay HLS) servers, no WebView.",
+      "permissions": {
+        "browser": false,
+        "cookies": "isolated",
+        "mediaProxy": true
+      },
+      "hosts": [
+        "animesub.site",
+        "*.animesub.site",
+        "api.anime3s.com",
+        "ssplay.top",
+        "*.ssplay.top",
+        "*.pages.dev",
+        "abysscdn.com",
+        "*.abysscdn.com",
+        "playhydrax.com",
+        "*.sssrr.org",
+        "*.trycloudflare.com"
+      ]
+    },
+    {
       "id": "vn.animetvn",
       "name": "AnimeTVN",
       "version": "1.0.1",
