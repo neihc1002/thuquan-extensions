@@ -324,16 +324,16 @@
     {
       "id": "vn.mongtruyen",
       "name": "MongTruyen",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "type": "novel",
       "lang": "vi",
       "description": "Truyện chữ ngôn tình, đam mỹ, chương có mật khẩu",
       "icon": "icons/vn.mongtruyen.png",
-      "url": "vn.mongtruyen-1.0.0.tqx",
-      "size": 107159,
-      "sha256": "15e4cc2e2dea201cb3d94d9467b3f11714992d82f14012f452bd612ab58bf614",
-      "signature": "Ug6o5IFDKNMjOn0iq2uenfS+rXfovGEH9ymfrK4DbmylVfIgWGwOweqVvug7DCN1Qv/1o04FXLtun8B7vhp2DA==",
-      "changelog": "Thu Quan 1.0",
+      "url": "vn.mongtruyen-1.0.1.tqx",
+      "size": 107263,
+      "sha256": "a026414c9b81d3ab250e60107fa2974d9dbe3af1ad14f3404fca26228f7ada60",
+      "signature": "zHU+B0J+c9vhDXjKmZBEDyBv0jU+VgxfnBpyYU54lLj3MTuWjF1kiESqrHULEb7Xtlqz+nk6SPjHsgOFngQ5Cw==",
+      "changelog": "Sửa tìm kiếm",
       "permissions": {},
       "hosts": [
         "*.mongtruyen.com"
