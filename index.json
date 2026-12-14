@@ -2,21 +2,21 @@
   "$schema": "https://thuquan.app/tqx/repo.schema.json",
   "name": "Thu Quan Repository",
   "apiVersion": 1,
-  "publicKey": "cOaV1G7YqLCJGtUt9gffLn1o1P3k5DsP3EWtOLH1+EI=",
+  "publicKey": "PSK1XKlLV0SMFYHdaU75mjQhKDHYwEKaJWvYd7Vl6zo=",
   "extensions": [
     {
       "id": "vn.3dsieunet",
       "name": "3D Siêu Nét",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "type": "video",
       "lang": "vi",
       "description": "Xem phim hoạt hình AI 3D trên 3D Siêu Nét (3dsieunet.com), thuyết minh và vietsub",
       "icon": "icons/vn.3dsieunet.png",
-      "url": "vn.3dsieunet-1.0.5.tqx",
-      "size": 79521,
-      "sha256": "49c2f80cba7acc69b4cc5ef6bb464dbdc0a5d51c88ec9c5fb82cbfc12c1b71c5",
-      "signature": "ghKN2k/QaMWL09W22rMk2fbi3Aa3m9jarhslCEtZ/Xl8wmkQZQQrI9e6UmvfsLL2BR2hfkzQjenMT66CxEFvAA==",
-      "changelog": "YouTube: use the VISIONOS client on macOS too (fixes 403 and seeking)",
+      "url": "vn.3dsieunet-1.0.6.tqx",
+      "size": 74684,
+      "sha256": "46364608c5b64fba72d71349d809f95d330b3e4f2d4abd2231b68c207b358c58",
+      "signature": "5PcwmZJzWcpVj/T2X9lj7pEbqy32+NdlYaOKGkzgedkaMchLTi6jA8fSrBE0wBsVfcIFt0E4xVzSvkc9r/XSBA==",
+      "changelog": "YouTube: VISIONOS HLS + EJS 0.9.0; Coi Gi Day: fix FB Turnstile/DASH/codec",
       "permissions": {
         "browser": true,
         "mediaProxy": true
@@ -47,7 +47,7 @@
       "url": "vn.animesub-1.0.1.tqx",
       "size": 53675,
       "sha256": "9ea8bb2e65e8a8e6dbaa5f3a3ec3d330b9e4de275ba1969d76c7efc3e826f18a",
-      "signature": "j2NopRHGyuOzPkRMfC5BO7fNIbshTur9TT/zn+Iu0BTi1ixYWZ/Jz7/Syvi0NhjN8TaQBsBzGGlS3mav4OzzBw==",
+      "signature": "cpbZSVqFHTvTHOeYW/nwGED7BpyjsXFs6EDgLzFDWgfAsXn1Frem4M9oUwBQr/tojl2jUsUiQ8Orv7m0Fu9cDg==",
       "changelog": "Quality menu: return every Hydrax rendition in track.qualities",
       "permissions": {
         "browser": false,
@@ -79,7 +79,7 @@
       "url": "vn.animetvn-1.1.1.tqx",
       "size": 140462,
       "sha256": "ccdd8287305c361d1b65f1d8c2c510f0f9e8da15510e96d46d4e58c2c688a6df",
-      "signature": "1BM33Z/LkF/ucmktpeSnCU2aadK3VgVQGmJDcMVgCRTUoCAIO5Az5I6RJaX+zhPsJ4XL4iYHi0Hh/rWhuKrODQ==",
+      "signature": "pjOANHvxN9P3uv/PP/XdBEq77dDhBcNqTG1p0bpMzTi8A75+ASDzNy3dBvS/+aImBflApB3uYQQShSkNm475BQ==",
       "changelog": "Quality menu: return every Hydrax rendition in track.qualities",
       "permissions": {
         "browser": true,
@@ -113,7 +113,7 @@
       "url": "vn.animevietsub-1.2.5.tqx",
       "size": 126787,
       "sha256": "a4c1a8db11539c99aa34e35421a93488ef1e525effb9dd52f14b0352d65d081b",
-      "signature": "9RAn+S1ibxCLsk77/Tq5i1mG2vXQqp1Dm9s74P9f2G+Fu4zR0jHo6GwrZcqcbQ6C5L+ShQpBL0ssveKACgTeDA==",
+      "signature": "x8Q54pKQqkCUIQ1tEidI3SC+ItCAhxkYb+K0+B8edPzPpJP5Dn58qTCVJScr5iFM//eD45/kBtSNdxH8PepKCQ==",
       "changelog": "macOS: retry when the player frame reloads during a fetch (Load failed)",
       "permissions": {
         "browser": true,
@@ -129,16 +129,16 @@
     {
       "id": "vn.coigiday",
       "name": "Coi Gì Đây",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "type": "video",
       "lang": "vi",
       "description": "Cộng đồng chia sẻ và khám phá phim (coigiday.xyz)",
       "icon": "icons/vn.coigiday.png",
-      "url": "vn.coigiday-1.1.1.tqx",
-      "size": 162225,
-      "sha256": "6d92e18c3aca6fc2dbf37e5e7911a0efc43fa871b2d431b22b8568817185d792",
-      "signature": "NmKkQu4R9XJHxSZ4asl4nHhNEPkuwFw2uYm85xXyb00Ld7ZKZd9Ybd949t18mQUvofmiQGVknfrE5UjeIRLeBw==",
-      "changelog": "YouTube: use the VISIONOS client on macOS too (fixes 403 and seeking)",
+      "url": "vn.coigiday-1.1.2.tqx",
+      "size": 162312,
+      "sha256": "638998c5e5df1dd70707ec8d70e838f8eef043747be96fca76dc4fd08a445fd8",
+      "signature": "f49soxBTnw2EDmuQgzcjBaYFvx7Yymz8vMkcAA9IwqYQGqIZI/rWIqpxr+70rF6+9wVsJrb8CijgOvvE7EvuCw==",
+      "changelog": "YouTube: VISIONOS HLS + EJS 0.9.0; Coi Gi Day: fix FB Turnstile/DASH/codec",
       "permissions": {
         "browser": true,
         "cookies": "isolated",
@@ -156,6 +156,7 @@
         "*.facebook.com",
         "fb.watch",
         "*.fbcdn.net",
+        "*.fbsbx.com",
         "youtube.com",
         "www.youtube.com",
         "m.youtube.com",
@@ -180,7 +181,7 @@
       "url": "vn.dkt-1.1.1.tqx",
       "size": 35825,
       "sha256": "e0ebb0bfa54dc79d6e8d2ccd97a3a2b06bab37ac828da57227bb7a878a5e7c26",
-      "signature": "/h3jMjlC5Zn8YR5bHtchqpJJRpWtkgorCLqK6WgVAb5m8PKi7ZZuBIO+ioD/0gYxb2HO16DCU2W8QlIUH6xbAA==",
+      "signature": "HwHZ2S2axf0gbhPuvkvMjqXcRuEOTNuFAXvJhkFyoWRZdMVVbi2EnY9iXeREirV4bvoFSBtEoou2Blw4AQCfBg==",
       "changelog": "Them muc Moi cap nhat (NguonC) theo gio, day Phim Moi va Chieu Rap 1 len dau trang chu, giam cache va tim kiem luon gom NguonC",
       "permissions": {
         "browser": true,
@@ -215,7 +216,7 @@
       "url": "vn.gamomephim-1.0.1.tqx",
       "size": 28905,
       "sha256": "e9084e4a7f3f213ab0e969346867193289c910cd46591361d074b6b33b9508be",
-      "signature": "yNnBWfHFoAY5Yd645h2vD9Bd6WZd42q/iJAmQ73GMRkG9ZBfMKB0H64mh+htAd50ygXwqqp2+wS4obe/xxIIAQ==",
+      "signature": "GkboeDs0zltVSGORyyxq7FZiyxqj0r95KZNV+82se09voKmuFRY3CcwDxaroC8Qyw0iREoRKZGHqA9AfSELKCA==",
       "changelog": "Cache genre lists; langlangson: sort and genre filters, more home rows",
       "permissions": {},
       "hosts": [
@@ -234,7 +235,7 @@
       "url": "vn.hoathinh3d-1.1.2.tqx",
       "size": 142031,
       "sha256": "f2d2cdec0016123432112fc25cdf009baf9e4cc525db447d24a6d4c08f274459",
-      "signature": "cq3dU4GTRbCwzwrbCSEAZ/DKzwC+7smtoS2ii5rEanKfyU/LO6SeR4v6oI3lLrraCFZXTCiK15q05bn96eaUCg==",
+      "signature": "b21VXt+AEvmN3L69YM6HClJxKmgkEGnZTmGslsHvzkTZsqHMBxRKdPL5+nrnvYsh7ZXUB1wq1VhqLRHMip6aCw==",
       "changelog": "Reuse one hidden WebView tab for lists, search and detail (much faster)",
       "permissions": {
         "browser": true,
@@ -257,16 +258,16 @@
     {
       "id": "vn.langlangson",
       "name": "Lãng Lãng Sơn",
-      "version": "1.0.28",
+      "version": "1.0.29",
       "type": "video",
       "lang": "vi",
       "description": "Xem phim trên Lãng Lãng Sơn (langlangson.xyz)",
       "icon": "icons/vn.langlangson.png",
-      "url": "vn.langlangson-1.0.28.tqx",
-      "size": 214361,
-      "sha256": "6d1c8e23b49319be69d6caa095a222fff560a05a0387a6c73c15bb32938cb84b",
-      "signature": "odNWfWnjoFPamrx5iHFiyrcXgHoKxMONJOkAjfHCPVTCnsNrfYP0EVFpwNNX/W5bfRu5j5IrW99I5nc1EgLHAw==",
-      "changelog": "YouTube: use the VISIONOS client on macOS too (fixes 403 and seeking)",
+      "url": "vn.langlangson-1.0.29.tqx",
+      "size": 209547,
+      "sha256": "a1e4e56c89f3fe8405da56f3a85355f995f51feeed26c8778723befb87ed065b",
+      "signature": "JSkKZlR4o7lSvAAlvFXDIf5nF6c5sJs3e0C5EFSC6OjUaXq2XIbK4LwZhc5KMg1XhqhMN9k97v6Oh3mb50z6Aw==",
+      "changelog": "YouTube: VISIONOS HLS + EJS 0.9.0; Coi Gi Day: fix FB Turnstile/DASH/codec",
       "permissions": {
         "browser": true,
         "cookies": "isolated",
@@ -310,7 +311,7 @@
       "url": "vn.luottruyen-1.2.0.tqx",
       "size": 5401,
       "sha256": "b8ca1373d9aecb32b0eb24789a2ad4dbfc262bf64fd52ce26dda2564d6f3b821",
-      "signature": "JRjbcyv6dDnpFKOr1rVQ2z0ogsvOXq3X8ZyyMGd3t7nWPDmqrgKmWARSKwUjkWWuru5WxlRdJ6hOpxQ9mCDzDg==",
+      "signature": "FUOO1xehrqI9vI3t92Wh+tgqD/PF1+XCbqPG3SgBd+LkExdqI0hQRIsxZqOIooQ59VhY3cgKq41Pg7xa60Y5Cw==",
       "changelog": "Add an optional sign-in cookie setting.",
       "permissions": {
         "cookies": "shared"
@@ -332,7 +333,7 @@
       "url": "vn.mongtruyen-1.0.1.tqx",
       "size": 107263,
       "sha256": "a026414c9b81d3ab250e60107fa2974d9dbe3af1ad14f3404fca26228f7ada60",
-      "signature": "zHU+B0J+c9vhDXjKmZBEDyBv0jU+VgxfnBpyYU54lLj3MTuWjF1kiESqrHULEb7Xtlqz+nk6SPjHsgOFngQ5Cw==",
+      "signature": "DVYEc2/58NVXvbUuc0NQ5CR6fSgcQ4Li0D1iP9uEfRyc7nT3pkwjC86ThUEKwtpUoCy/1yykdVhcotBrhtD4Dw==",
       "changelog": "Sửa tìm kiếm",
       "permissions": {},
       "hosts": [
@@ -349,7 +350,7 @@
       "url": "vn.phim4k-1.0.0.tqx",
       "size": 6497,
       "sha256": "8b05979ab721111f9ac612adaad1ded626534d62a2d55042d46c83216cdec2e2",
-      "signature": "MjTy1wDjVpXpM5iOsQluRdLOL8mLPR+uP+EUuDLBF8LEXkVrUTOnwoANFmhXzQXOiD2M4/mdr6yF1mGPvBZSCA==",
+      "signature": "hh9+DxxnZJb3fYARZFVsEvIFadtsjHhltPEEmWZLOU8GYv2dYSHZlZXbALZDvgcmNOEpcOgpN6zNSwn83AY3Cg==",
       "changelog": "Thu Quan 1.0",
       "permissions": {
         "cookies": "isolated",
@@ -366,16 +367,16 @@
     {
       "id": "vn.phimaihot",
       "name": "Phim AI Hot",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "type": "video",
       "lang": "vi",
       "description": "Phim AI đang hot trên YouTube gom theo thể loại: phim Trung Quốc, hoạt hình, fantasy, phim ngắn… xem trực tiếp trong app.",
       "icon": "icons/vn.phimaihot.png",
-      "url": "vn.phimaihot-1.0.1.tqx",
-      "size": 74955,
-      "sha256": "108e49d092798a6ae6e12ba7cfa77fbdf7b90b6d9388d0e40f71137985ae7d47",
-      "signature": "/2Bk7S3bN3Ld3pWTgZDNsi1MAOjbZ9woXePG/xEKNaKg1Bh4PXWUkUTTMsFc5Zn/jNuo2A7LILeb5irviIAWCA==",
-      "changelog": "YouTube: use the VISIONOS client on macOS too (fixes 403 and seeking)",
+      "url": "vn.phimaihot-1.0.2.tqx",
+      "size": 70140,
+      "sha256": "d0224492cc5a388495cf3a898f1e8693223bd8c6eed316b0c77ad5f6c200164c",
+      "signature": "4s8n8Yc55W3rhr/SP2qORojRCd7fDqFbWIZtai7wDCumiPsoWeXeWpaVJFf4h0Ewz0fEU3mKTHQpH3tkUH2kDw==",
+      "changelog": "YouTube: VISIONOS HLS + EJS 0.9.0; Coi Gi Day: fix FB Turnstile/DASH/codec",
       "permissions": {
         "browser": true,
         "mediaProxy": true
@@ -403,7 +404,7 @@
       "url": "vn.streamimdb-1.3.1.tqx",
       "size": 14632,
       "sha256": "d798ce1f1a70714352dee09d9a67ce39b5d7683e5a6402e0beee87099da7911c",
-      "signature": "ONsj3N2j3876Rf8HYGYaxfSfZ/c/d7Bum+JwsdpZhgB5yDdk9n28YybTVfnsIdPOUUH6reWNf7/de2MwCdDMDQ==",
+      "signature": "PINQTeOYbwPa9RrxAY5YveToi5We7qx13K0jfRxPml3OGXHUD6khqYbE949deIz4OSslj83QM54VoBvtGpUQAA==",
       "changelog": "Vietsub is now the first/preferred server; falls back to the next server when a title has no Vietnamese source.",
       "permissions": {
         "browser": true,
@@ -470,7 +471,7 @@
       "url": "vn.truyenfull-1.0.0.tqx",
       "size": 23030,
       "sha256": "6b6490f6d4b52e19ed38c3512ac5d30883150e67ee97bb4321aa73384625d9e9",
-      "signature": "Ponb4zbM5a/CBajysj+OHPYmHNwU1IXqLQFjiBOA1aPf/u3qTx5BVFCWuaPRT/BhNSxOVAgjLAUkbOYHpttvCQ==",
+      "signature": "wOLeDeL00zWMYD5kvCX6oY9tjwk4R1/b8u0HuEPWl1Ktk4ZR/cw1haWNgNKQY72J3sAJbJaXGsan8dw4Q+bjCQ==",
       "changelog": "Thu Quan 1.0",
       "permissions": {},
       "hosts": [
@@ -489,7 +490,7 @@
       "url": "vn.tutientv-1.0.0.tqx",
       "size": 8275,
       "sha256": "44164aa8d62563dc20e492e54342b016a1cf375bbb9ceabe05171908625201a8",
-      "signature": "M8HtV36+RujQr3NCPNDEfpaURzfjm0iT/NBxw0pnPaPnQmjTwwtcImqbn3dzxW6hVSLCzVL9m4Beyv0ys8yUCA==",
+      "signature": "8Oab9UApQP2CksyIa6KbvGn3oxyeFxTg8KH/ixkPwVGmaDFOMEyEZWPDQd6xRIq5quSRvOdWx20OBLMEy5ejAQ==",
       "changelog": "Initial release",
       "permissions": {
         "mediaProxy": true
@@ -512,7 +513,7 @@
       "url": "vn.tyt-1.0.2.tqx",
       "size": 11576,
       "sha256": "517da3003efcec96ae370168376536cbd074e5b6ea9bb4e8aab23e42024ef66d",
-      "signature": "h+dMHcdY+0BL3jeUp4hwuVAbAv6Ra7E6N88H0a1+kKKKMG5QkwsnZdzX5lAl8j8i6QFC936i1HTZAoFmTtozDQ==",
+      "signature": "hhCI4Z/5D/M1vEsPJUuTiumby+tZ1JJF+Wli0Su8+Bgp8KjuGXivP/AzneMXU4BxEfDlz6o/3kI1ywHAiaJwDw==",
       "changelog": "Serialize token refresh so parallel downloads don't lose the TYT session",
       "permissions": {
         "cookies": "isolated"
