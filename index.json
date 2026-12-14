@@ -524,6 +524,51 @@
         "*.tytnv.me",
         "*.tytnv.com"
       ]
+    },
+    {
+      "id": "vn.upcofilm",
+      "name": "UPCO Film",
+      "version": "1.0.0",
+      "type": "video",
+      "lang": "vi",
+      "description": "Xem phim AI 4K, hoạt hình 3D, phim ngắn và series dài tập trên UPCO Film (phimai.upco.vn)",
+      "icon": "icons/vn.upcofilm.png",
+      "url": "vn.upcofilm-1.0.0.tqx",
+      "size": 129743,
+      "sha256": "a658a05443b0f9d611706ae0b8e8ea95ec62ff5f26a4c89dbfe1a342ebc73ffb",
+      "signature": "oDUsYmB5RGYhxUwsXfT0jbVK29qqgiiz31GhTtOacLVQhIrbm88Q9/tdg1OXoiZ/uj4jR7Lck1Z06v6T+l67Cw==",
+      "changelog": "Add UPCO Film (phimai.upco.vn): Bilibili 1080p + Vietsub, Facebook CDN HD/360p, YouTube HLS",
+      "permissions": {
+        "browser": true,
+        "mediaProxy": true
+      },
+      "hosts": [
+        "phimai.upco.vn",
+        "*.upco.vn",
+        "*.workers.dev",
+        "*.akamaized.net",
+        "*.bilivideo.com",
+        "*.bilivideo.cn",
+        "*.hdslb.com",
+        "facebook.com",
+        "www.facebook.com",
+        "m.facebook.com",
+        "*.facebook.com",
+        "fb.watch",
+        "*.fbcdn.net",
+        "*.fbsbx.com",
+        "youtube.com",
+        "www.youtube.com",
+        "m.youtube.com",
+        "youtu.be",
+        "*.youtube.com",
+        "*.ytimg.com",
+        "*.googlevideo.com",
+        "jnn-pa.googleapis.com",
+        "www.google.com",
+        "github.com",
+        "*.githubusercontent.com"
+      ]
     }
   ]
 }
