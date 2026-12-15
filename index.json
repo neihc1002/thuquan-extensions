@@ -598,6 +598,36 @@
         "github.com",
         "*.githubusercontent.com"
       ]
+    },
+    {
+      "id": "vn.xem20",
+      "name": "Xem20",
+      "version": "1.0.0",
+      "type": "video",
+      "lang": "vi",
+      "description": "Xem phim thuyết minh VN chất lượng cao trên Xem20.net (yêu cầu đăng nhập — dùng WebView login một lần).",
+      "icon": "icons/vn.xem20.png",
+      "url": "vn.xem20-1.0.0.tqx",
+      "size": 141359,
+      "sha256": "bb48d672aa9d6dd78293f6413054f4e9946d1a220fa608df989f976641948705",
+      "signature": "Q+9bR8Ef3JWPDM3BUHo5nXJWy5v7ZGeDJeNJ39a/w+NPse+CYlHgVk0d7BiMX5gA8LO0wb3PIIjnzw+tuvrHBQ==",
+      "changelog": "1.0.0: khởi tạo ext Xem20.net — WebView login, duyệt /loc-phim/danh-sach/the-loai, filter sort/type/category/region/year, search, detail JSON-LD, episode list, player qua cd-watch-payload (remux MP4 mặc định + direct MKV tuỳ chọn), subtitle VTT.",
+      "permissions": {
+        "cookies": "shared",
+        "mediaProxy": true
+      },
+      "hosts": [
+        "xem20.net",
+        "xem14.net",
+        "*.xem20.net",
+        "dl.downfshare.top",
+        "downfshare.top",
+        "*.downfshare.top",
+        "image.tmdb.org",
+        "wsrv.nl",
+        "img.ophim.live",
+        "phimimg.com"
+      ]
     }
   ]
 }
