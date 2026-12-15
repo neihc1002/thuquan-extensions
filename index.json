@@ -256,6 +256,35 @@
       ]
     },
     {
+      "id": "vn.hhai",
+      "name": "Hoathinhai",
+      "version": "1.0.0",
+      "type": "video",
+      "lang": "vi",
+      "description": "Xem phim đam mỹ (Boy Love) vietsub, phim tổng hợp và hoạt hình AI trên Hoathinhai.com.",
+      "icon": "icons/vn.hhai.png",
+      "url": "vn.hhai-1.0.0.tqx",
+      "size": 139537,
+      "sha256": "3056c73ad77860f7925fed91ce577eb7d84972e6023dde8c7312f0b161e747e8",
+      "signature": "keZxZaxVEI2ge+xSprkPx9zlC921AhC+pctVBDttpS44Tmq3UzA6n9a007J4Q8ug94VIBdFskEQGsC1f8K92CQ==",
+      "changelog": "1.0.0: khởi tạo ext Hoathinhai.com — duyệt /dam-my (BL, 1050 title), /phim-tong-hop (KKPhim), /phim (YouTube). Chip 8 quốc gia BL. Search qua KKPhim. Stream HLS trực tiếp từ KKPhim; dam-my chỉ phát được tập có mirror trên KKPhim.",
+      "permissions": {
+        "cookies": "isolated",
+        "mediaProxy": true
+      },
+      "hosts": [
+        "hoathinhai.com",
+        "*.hoathinhai.com",
+        "phimapi.com",
+        "phimimg.com",
+        "image.tmdb.org",
+        "i.ytimg.com",
+        "blogger.googleusercontent.com",
+        "*.kvp1202.com",
+        "*.phimapi.com"
+      ]
+    },
+    {
       "id": "vn.langlangson",
       "name": "Lãng Lãng Sơn",
       "version": "1.0.29",
