@@ -602,16 +602,16 @@
     {
       "id": "vn.xem20",
       "name": "Xem20",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "type": "video",
       "lang": "vi",
       "description": "Xem phim thuyết minh VN chất lượng cao trên Xem20.net (yêu cầu đăng nhập — dùng WebView login một lần).",
       "icon": "icons/vn.xem20.png",
-      "url": "vn.xem20-1.0.1.tqx",
-      "size": 142558,
-      "sha256": "3d4a49c62a6d8f9b80c5e89809ea75fe56716cdfb2267975d25bfc9545e231fe",
-      "signature": "iu0d4fXoeuoxl2YCAfKQRGdSoZn/gckwxOtGlqciCrT9qph/x3l1o2Ji2LbEVj58S1260tUe+UQpKeN2UqeGDg==",
-      "changelog": "1.0.1: fix iOS/Safari — remux gốc trả HEVC+EAC3 iOS không chơi được. Ép ?quality=compat&audio=<viet> → server transcode AVC+AAC. Đổi setting stream_kind thành 3 mức: compat (mặc định), original, direct. Mỗi chapter giờ có 3 server tương ứng.",
+      "url": "vn.xem20-1.0.2.tqx",
+      "size": 142767,
+      "sha256": "f3728a005820bbb88b6b5b83379b75c9eb5072dde5cd358a1f66de32d13fa317",
+      "signature": "931pefriRmGp6rONYXZBODlyfRuWQyVUTtawLYwzI9yS+ENOfcw524UAM+UlWZKYT4H8DfFxWVhAX6zL6wkPCg==",
+      "changelog": "1.0.2: giữ codec gốc. Nguồn cơn fail iOS là /remux gốc mux cả track EAC3; ép audio=<viet>&quality=original → fMP4 chỉ có hvc1+mp4a → iOS 11+/iPhone 7+ phát HEVC Main10 BT.709 trực tiếp. Đổi default stream_kind=original, compat/direct là fallback.",
       "permissions": {
         "cookies": "shared",
         "mediaProxy": true
