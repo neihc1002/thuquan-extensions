@@ -343,15 +343,15 @@
     {
       "id": "vn.phim4k",
       "name": "Phim 4K",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "type": "video",
       "lang": "vi",
       "description": "Xem phim bộ / phim lẻ / hoạt hình trên kho dùng chung của Phim 4K (KKPhim/NguonC), HLS trực tiếp từ phim1280.tv & kkphimplayer6.com, không cần ký.",
-      "url": "vn.phim4k-1.0.0.tqx",
-      "size": 6497,
-      "sha256": "8b05979ab721111f9ac612adaad1ded626534d62a2d55042d46c83216cdec2e2",
-      "signature": "hh9+DxxnZJb3fYARZFVsEvIFadtsjHhltPEEmWZLOU8GYv2dYSHZlZXbALZDvgcmNOEpcOgpN6zNSwn83AY3Cg==",
-      "changelog": "Thu Quan 1.0",
+      "url": "vn.phim4k-1.1.0.tqx",
+      "size": 7671,
+      "sha256": "ec747901d35e2925525802d533f77a798c4e64ab293d3207393504fc8084cc08",
+      "signature": "Zp1N7iq0FtstbTnzZu+GL2BGIkNLMH2/lO4hclfm2XrBaYE8FmE9bvxc8g70lza/zm+LJQLpLY6mXc32czfRBw==",
+      "changelog": "1.1.0: thêm lọc theo ngôn ngữ (vietsub/thuyết minh/lồng tiếng), sắp xếp theo mới cập nhật/mới thêm/theo năm (desc/asc), và áp chéo category/country/year trên mọi path (thể loại, quốc gia, năm, tìm kiếm)",
       "permissions": {
         "cookies": "isolated",
         "mediaProxy": true
