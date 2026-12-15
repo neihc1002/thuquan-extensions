@@ -343,15 +343,15 @@
     {
       "id": "vn.phim4k",
       "name": "Phim 4K",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "type": "video",
       "lang": "vi",
       "description": "Xem phim bộ / phim lẻ / hoạt hình trên kho dùng chung của Phim 4K (KKPhim/NguonC), HLS trực tiếp từ phim1280.tv & kkphimplayer6.com, không cần ký.",
-      "url": "vn.phim4k-1.1.0.tqx",
-      "size": 7671,
-      "sha256": "ec747901d35e2925525802d533f77a798c4e64ab293d3207393504fc8084cc08",
-      "signature": "Zp1N7iq0FtstbTnzZu+GL2BGIkNLMH2/lO4hclfm2XrBaYE8FmE9bvxc8g70lza/zm+LJQLpLY6mXc32czfRBw==",
-      "changelog": "1.1.0: thêm lọc theo ngôn ngữ (vietsub/thuyết minh/lồng tiếng), sắp xếp theo mới cập nhật/mới thêm/theo năm (desc/asc), và áp chéo category/country/year trên mọi path (thể loại, quốc gia, năm, tìm kiếm)",
+      "url": "vn.phim4k-1.2.0.tqx",
+      "size": 8030,
+      "sha256": "c0ea01b8ed280caf04b63b4a03325abde2855237e4199c9dc358775b14e90570",
+      "signature": "hLlQUMrwN/TXTmALJZ7Yioo40FGWBWHwldbsXZO4+8NsuACcvWs9GkWjH7VYJfNInhorlmP8JVBL7+Rb0hjTAg==",
+      "changelog": "1.2.0: trộn Loại / Quốc gia / Năm (10 năm gần) / Ngôn ngữ vào danh sách chip Thể loại — app TQX hiện chưa render filters(), đây là cách duy nhất surface filter trực tiếp cho user",
       "permissions": {
         "cookies": "isolated",
         "mediaProxy": true
