@@ -602,16 +602,16 @@
     {
       "id": "vn.xem20",
       "name": "Xem20",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "type": "video",
       "lang": "vi",
       "description": "Xem phim thuyết minh VN chất lượng cao trên Xem20.net (yêu cầu đăng nhập — dùng WebView login một lần).",
       "icon": "icons/vn.xem20.png",
-      "url": "vn.xem20-1.0.3.tqx",
-      "size": 143565,
-      "sha256": "e98b6c7331515d4c38da541a1dd01b7adae4ea5bb98d7edc53165b91bc53aa51",
-      "signature": "WAtXWf81US3tUOjLqV0hXn/KqiYakCM17gyqQvESqctC/XYPYb2SyKgcsxj/R22N/o8VkfgYCeK4NkmEqyOICg==",
-      "changelog": "1.0.3: fix iOS CoreMediaErrorDomain -12939 (byte range and no content length). /remux là transcode on-the-fly, server trả chunked + Accept-Ranges:none + không Content-Length; AVPlayer đòi 1 trong 2. Fix: bọc URL vào HLS VOD single-segment m3u8; HLS pipeline dùng #EXTINF, không cần Content-Length. Server #1/2 là HLS wrap (iOS mặc định), #3/4 MP4 trực tiếp (Android), #5 MKV gốc (Infuse/VLC).",
+      "url": "vn.xem20-1.0.4.tqx",
+      "size": 144044,
+      "sha256": "e81fb542f137974877f1ab481e0ee3c2f5974c1158894bdd4f0f16301bc6d1a7",
+      "signature": "5I4JgtnoUHy7mozLcQZWJpmgiZZh1KIQNTAV7eRRGoaxSgEL/GhGUcRKsA5f/s6cV/jbldw2v2erfYjfDHCHDQ==",
+      "changelog": "1.0.4: tua được trên iOS. HLS wrap trước chỉ 1 segment nên không tua được quá vùng đã buffer. Chia thành N segments 20s, mỗi segment URL là /remux?start=<sec>, có #EXT-X-DISCONTINUITY trước mỗi segment để player ghép timestamp theo EXTINF cộng dồn (vì server reset tfdt=0 mỗi connection transcode).",
       "permissions": {
         "cookies": "shared",
         "mediaProxy": true
