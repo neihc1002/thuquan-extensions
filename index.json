@@ -602,16 +602,16 @@
     {
       "id": "vn.xem20",
       "name": "Xem20",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "type": "video",
       "lang": "vi",
       "description": "Xem phim thuyết minh VN chất lượng cao trên Xem20.net (yêu cầu đăng nhập — dùng WebView login một lần).",
       "icon": "icons/vn.xem20.png",
-      "url": "vn.xem20-1.0.2.tqx",
-      "size": 142767,
-      "sha256": "f3728a005820bbb88b6b5b83379b75c9eb5072dde5cd358a1f66de32d13fa317",
-      "signature": "931pefriRmGp6rONYXZBODlyfRuWQyVUTtawLYwzI9yS+ENOfcw524UAM+UlWZKYT4H8DfFxWVhAX6zL6wkPCg==",
-      "changelog": "1.0.2: giữ codec gốc. Nguồn cơn fail iOS là /remux gốc mux cả track EAC3; ép audio=<viet>&quality=original → fMP4 chỉ có hvc1+mp4a → iOS 11+/iPhone 7+ phát HEVC Main10 BT.709 trực tiếp. Đổi default stream_kind=original, compat/direct là fallback.",
+      "url": "vn.xem20-1.0.3.tqx",
+      "size": 143565,
+      "sha256": "e98b6c7331515d4c38da541a1dd01b7adae4ea5bb98d7edc53165b91bc53aa51",
+      "signature": "WAtXWf81US3tUOjLqV0hXn/KqiYakCM17gyqQvESqctC/XYPYb2SyKgcsxj/R22N/o8VkfgYCeK4NkmEqyOICg==",
+      "changelog": "1.0.3: fix iOS CoreMediaErrorDomain -12939 (byte range and no content length). /remux là transcode on-the-fly, server trả chunked + Accept-Ranges:none + không Content-Length; AVPlayer đòi 1 trong 2. Fix: bọc URL vào HLS VOD single-segment m3u8; HLS pipeline dùng #EXTINF, không cần Content-Length. Server #1/2 là HLS wrap (iOS mặc định), #3/4 MP4 trực tiếp (Android), #5 MKV gốc (Infuse/VLC).",
       "permissions": {
         "cookies": "shared",
         "mediaProxy": true
